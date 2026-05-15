@@ -1,0 +1,1187 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=utf-8">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Aptos;
+	panose-1:2 11 0 4 2 2 2 2 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+.MsoChpDefault
+	{font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal><span lang=EN-IN>&lt;!DOCTYPE html&gt;&lt;html lang=”en”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&lt;head&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  &lt;meta charset=”UTF-8” /&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  &lt;meta name=”viewport”
+content=”width=device-width, initial-scale=1.0” /&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  &lt;title&gt;History Revision Progress
+Tracker&lt;/title&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  &lt;style&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    :root{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --bg:#f5f7fb;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --card:#ffffff;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --text:#172033;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --muted:#667085;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --line:#e6eaf2;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --primary:#2563eb;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --primary-2:#1d4ed8;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --success:#16a34a;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --warning:#f59e0b;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --danger:#ef4444;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --shadow:0 10px 30px rgba(15,23,42,.08);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      --radius:22px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    *{box-sizing:border-box}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Body{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Margin:0;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>     
+Font-family:system-ui,-apple-system,BlinkMacSystemFont,”Segoe
+UI”,Roboto,Arial,sans-serif;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>     
+Background:linear-gradient(180deg,#eef4ff 0%, var(--bg) 180px, var(--bg) 100%);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Color:var(--text);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .app{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Max-width:1200px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Margin:0 auto;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Padding:20px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .header{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Display:flex;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Gap:16px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Align-items:flex-start;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Justify-content:space-between;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Flex-wrap:wrap;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Margin-bottom:18px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .hero{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Background:rgba(255,255,255,.88);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border:1px solid
+rgba(255,255,255,.7);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Box-shadow:var(--shadow);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border-radius:28px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Padding:20px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Flex:1 1 520px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Backdrop-filter: blur(8px);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .title{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Margin:0 0 6px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Font-size:clamp(24px, 4vw, 34px);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Line-height:1.1;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .subtitle{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Margin:0;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Color:var(--muted);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Font-size:14px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .top-metrics{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Display:grid;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>     
+Grid-template-columns:repeat(4,minmax(120px,1fr));</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Gap:12px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Margin-top:16px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .metric{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Background:#fff;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border:1px solid var(--line);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border-radius:18px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Padding:14px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Min-height:92px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .metric
+.label{font-size:12px;color:var(--muted);margin-bottom:8px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .metric
+.value{font-size:24px;font-weight:800;letter-spacing:-.02em}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .metric
+.hint{font-size:12px;color:var(--muted);margin-top:4px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .panel{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Background:var(--card);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border:1px solid var(--line);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border-radius:var(--radius);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Box-shadow:var(--shadow);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Overflow:hidden;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Margin-bottom:18px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .tabs{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Display:flex;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Gap:8px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Padding:10px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border-bottom:1px solid var(--line);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Background:#fafcff;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Overflow:auto;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .tab{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border:1px solid var(--line);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Background:white;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Color:var(--text);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Padding:12px 16px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border-radius:14px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Cursor:pointer;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Font-weight:700;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      White-space:nowrap;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Transition:.15s ease;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .tab.active{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Background:var(--primary);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Color:white;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border-color:var(--primary);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Box-shadow:0 8px 18px
+rgba(37,99,235,.22);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .content{padding:16px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .section{display:none}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .section.active{display:block}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .grid{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Display:grid;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Gap:14px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.grid.cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .card{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Background:#fff;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border:1px solid var(--line);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border-radius:20px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Padding:16px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .card h3{margin:0 0
+12px;font-size:18px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .muted{color:var(--muted)}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .form-row{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Display:grid;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>     
+Grid-template-columns:repeat(4,minmax(0,1fr));</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Gap:12px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Margin-bottom:12px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.form-row.two{grid-template-columns:repeat(2,minmax(0,1fr))}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+Label{display:block;font-size:12px;font-weight:700;color:#344054;margin-bottom:6px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Input, textarea, select{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Width:100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border:1px solid #d6dbe8;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border-radius:14px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Padding:12px 13px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Font:inherit;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Background:#fff;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Color:var(--text);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Outline:none;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+Textarea{min-height:92px;resize:vertical}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Input:focus, textarea:focus,
+select:focus{border-color:var(--primary); box-shadow:0 0 0 4px
+rgba(37,99,235,.12)}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Button{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border:none;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Border-radius:14px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Padding:12px 16px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Font-weight:800;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Cursor:pointer;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Font:inherit;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.btn-primary{background:var(--primary);color:white}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.btn-primary:hover{background:var(--primary-2)}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.btn-light{background:#eef2ff;color:#1d4ed8}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.btn-danger{background:#fee2e2;color:#991b1b}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.btn-ghost{background:#f8fafc;color:#334155;border:1px solid var(--line)}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .table-wrap{overflow:auto;border:1px
+solid var(--line);border-radius:18px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+Table{width:100%;border-collapse:collapse;min-width:1000px;background:#fff}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Th,td{padding:12px
+10px;border-bottom:1px solid #eef2f7;text-align:left;vertical-align:top}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Th{position:sticky;top:0;background:#f8fbff;font-size:12px;color:#475467;text-transform:uppercase;letter-spacing:.03em;z-index:1}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Tr:hover td{background:#fafcff}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.small{font-size:12px;color:var(--muted)}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .pill{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>     
+Display:inline-flex;align-items:center;gap:6px;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Padding:6px
+10px;border-radius:999px;background:#eef2ff;color:#1d4ed8;font-size:12px;font-weight:700;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.status-good{background:#dcfce7;color:#166534}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.status-mid{background:#fef3c7;color:#92400e}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .status-low{background:#fee2e2;color:#991b1b}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .schedule-list{display:grid;gap:10px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .schedule-item{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>     
+Display:grid;grid-template-columns:160px 1fr 100px;gap:10px;align-items:center;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Padding:12px;border:1px solid var(--line);border-radius:16px;background:#fff;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .schedule-item
+input[type=”time”]{padding:10px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.summary-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .summary-box{background:#fff;border:1px
+solid var(--line);border-radius:18px;padding:14px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .summary-box
+.k{font-size:12px;color:var(--muted)}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .summary-box
+.v{font-size:22px;font-weight:800;margin-top:8px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.progress{height:12px;border-radius:999px;background:#edf2f7;overflow:hidden}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .bar{height:100%;border-radius:999px;background:linear-gradient(90deg,#2563eb,#60a5fa)}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>   
+.footer-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .helpbox{background:#f8fbff;border:1px
+dashed #bfd2ff;border-radius:18px;padding:14px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    .two-col{display:grid;grid-template-columns:1.1fr
+.9fr;gap:14px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    @media (max-width: 980px){</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>     
+.top-metrics,.summary-grid,.grid.cols-2,.grid.cols-3,.grid.cols-4,.form-row,.two-col{grid-template-columns:1fr
+1fr}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>     
+.schedule-item{grid-template-columns:1fr}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    @media (max-width: 680px){</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>     
+.top-metrics,.summary-grid,.grid.cols-2,.grid.cols-3,.grid.cols-4,.form-row,.two-col{grid-template-columns:1fr}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      .app{padding:12px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      .content{padding:12px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      .hero{padding:16px}</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  &lt;/style&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&lt;/head&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&lt;body&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  &lt;div class=”app”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;div class=”header”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      &lt;div class=”hero”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;h1 class=”title”&gt;History
+Revision Progress Tracker&lt;/h1&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;p
+class=”subtitle”&gt;Single-page tracker with local save, daily logging,
+weekly/monthly summaries, and schedule setup.&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;div class=”top-metrics”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”metric”&gt;&lt;div
+class=”label”&gt;Today’s Score&lt;/div&gt;&lt;div class=”value” id=”todayScore”&gt;0&lt;/div&gt;&lt;div
+class=”hint” id=”todayScoreHint”&gt;No entry yet&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”metric”&gt;&lt;div
+class=”label”&gt;This Week&lt;/div&gt;&lt;div class=”value”
+id=”weekScore”&gt;0&lt;/div&gt;&lt;div class=”hint”&gt;Average daily
+score&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”metric”&gt;&lt;div
+class=”label”&gt;This Month&lt;/div&gt;&lt;div class=”value”
+id=”monthScore”&gt;0&lt;/div&gt;&lt;div class=”hint”&gt;Average daily
+score&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”metric”&gt;&lt;div
+class=”label”&gt;Study Streak&lt;/div&gt;&lt;div class=”value”
+id=”streak”&gt;0&lt;/div&gt;&lt;div class=”hint”&gt;Consecutive study
+days&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;/div&gt;&lt;div class=”panel”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  &lt;div class=”tabs”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;button class=”tab active”
+data-tab=”daily”&gt;Daily Tracker&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;button class=”tab”
+data-tab=”weekly”&gt;Weekly Summary&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;button class=”tab”
+data-tab=”monthly”&gt;Monthly Summary&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;button class=”tab”
+data-tab=”setup”&gt;Setup&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  &lt;div class=”content”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;section class=”section active”
+id=”daily”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      &lt;div class=”grid cols-2”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;div class=”card”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;h3&gt;Add / Update Daily
+Entry&lt;/h3&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”form-row two”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>           
+&lt;div&gt;&lt;label&gt;Date&lt;/label&gt;&lt;input type=”date”
+id=”date”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>           
+&lt;div&gt;&lt;label&gt;Day&lt;/label&gt;&lt;input type=”text” id=”day”
+placeholder=”Auto from date”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”form-row”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Week
+No&lt;/label&gt;&lt;input type=”number” id=”weekNo” min=”1”
+placeholder=”Auto”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Month
+No&lt;/label&gt;&lt;input type=”number” id=”monthNo” min=”1”
+placeholder=”Auto”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Planned
+Study Minutes&lt;/label&gt;&lt;input type=”number” id=”plannedStudy” min=”0”
+step=”1”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Actual
+Study Minutes&lt;/label&gt;&lt;input type=”number” id=”actualStudy” min=”0”
+step=”1”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”form-row”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Break
+Minutes&lt;/label&gt;&lt;input type=”number” id=”breakMinutes” min=”0”
+step=”1”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Tasks
+Planned&lt;/label&gt;&lt;input type=”number” id=”tasksPlanned” min=”0”
+step=”1”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Tasks
+Done&lt;/label&gt;&lt;input type=”number” id=”tasksDone” min=”0”
+step=”1”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Time
+Efficiency %&lt;/label&gt;&lt;input type=”number” id=”timeEfficiency” min=”0”
+max=”100” step=”0.1” placeholder=”Auto”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”form-row two”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Topics
+/ Chapter&lt;/label&gt;&lt;input type=”text” id=”topics” placeholder=”e.g.
+Ancient India: Harappan Civilisation”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Daily
+Efficiency Score&lt;/label&gt;&lt;input type=”number” id=”dailyScore” min=”0”
+max=”100” step=”0.1” placeholder=”Auto”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”form-row two”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>           
+&lt;div&gt;&lt;label&gt;Notes&lt;/label&gt;&lt;textarea id=”notes”
+placeholder=”What went well, what to improve…”&gt;&lt;/textarea&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Tasks
+Planned / Done Preview&lt;/label&gt;&lt;div class=”helpbox”&gt;&lt;div
+class=”small”&gt;Your score is auto-calculated from study time, task
+completion, and time efficiency. You can still override it manually if
+needed.&lt;/div&gt;&lt;div style=”margin-top:12px” class=”progress”&gt;&lt;div
+class=”bar” id=”scoreBar” style=”width:0%”&gt;&lt;/div&gt;&lt;/div&gt;&lt;div
+style=”margin-top:10px”&gt;&lt;span class=”pill” id=”scorePill”&gt;Score:
+0&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”btnrow”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;button class=”btn-primary”
+id=”saveBtn”&gt;Save Entry&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;button class=”btn-light”
+id=”newBtn”&gt;New Blank Entry&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;button class=”btn-ghost”
+id=”fillTodayBtn”&gt;Load Today&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;button class=”btn-danger”
+id=”deleteBtn”&gt;Delete Selected&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;div class=”card”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;h3&gt;Daily Log&lt;/h3&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”table-wrap”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;table&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>              &lt;thead&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>                &lt;tr&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>                 
+&lt;th&gt;Date&lt;/th&gt;&lt;th&gt;Day&lt;/th&gt;&lt;th&gt;Week&lt;/th&gt;&lt;th&gt;Month&lt;/th&gt;&lt;th&gt;Planned&lt;/th&gt;&lt;th&gt;Actual&lt;/th&gt;&lt;th&gt;Break&lt;/th&gt;&lt;th&gt;Topics&lt;/th&gt;&lt;th&gt;Tasks&lt;/th&gt;&lt;th&gt;Efficiency&lt;/th&gt;&lt;th&gt;Score&lt;/th&gt;&lt;th&gt;Notes&lt;/th&gt;&lt;th&gt;Action&lt;/th&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>                &lt;/tr&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>              &lt;/thead&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>              &lt;tbody
+id=”dailyTable”&gt;&lt;/tbody&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;/table&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;/section&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;section class=”section”
+id=”weekly”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      &lt;div class=”card”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;h3&gt;Weekly Summary&lt;/h3&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;div class=”summary-grid”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div
+class=”summary-box”&gt;&lt;div class=”k”&gt;Week with most
+study&lt;/div&gt;&lt;div class=”v” id=”bestWeek”&gt;-&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div
+class=”summary-box”&gt;&lt;div class=”k”&gt;Average weekly
+score&lt;/div&gt;&lt;div class=”v” id=”avgWeekScore”&gt;0&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div
+class=”summary-box”&gt;&lt;div class=”k”&gt;Best week score&lt;/div&gt;&lt;div
+class=”v” id=”maxWeekScore”&gt;0&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div
+class=”summary-box”&gt;&lt;div class=”k”&gt;Total study
+minutes&lt;/div&gt;&lt;div class=”v” id=”totalStudyWeek”&gt;0&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;div
+style=”height:14px”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;div class=”table-wrap”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;table
+style=”min-width:900px”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;thead&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>             
+&lt;tr&gt;&lt;th&gt;Week&lt;/th&gt;&lt;th&gt;Study
+Days&lt;/th&gt;&lt;th&gt;Planned Minutes&lt;/th&gt;&lt;th&gt;Actual Minutes&lt;/th&gt;&lt;th&gt;Tasks
+Done&lt;/th&gt;&lt;th&gt;Avg Time Efficiency&lt;/th&gt;&lt;th&gt;Avg
+Score&lt;/th&gt;&lt;th&gt;Completion&lt;/th&gt;&lt;/tr&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;/thead&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;tbody
+id=”weeklyTable”&gt;&lt;/tbody&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/table&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;/section&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;section class=”section”
+id=”monthly”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      &lt;div class=”card”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;h3&gt;Monthly
+Summary&lt;/h3&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;div class=”summary-grid”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div
+class=”summary-box”&gt;&lt;div class=”k”&gt;Best month&lt;/div&gt;&lt;div
+class=”v” id=”bestMonth”&gt;-&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div
+class=”summary-box”&gt;&lt;div class=”k”&gt;Average monthly
+score&lt;/div&gt;&lt;div class=”v”
+id=”avgMonthScore”&gt;0&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div
+class=”summary-box”&gt;&lt;div class=”k”&gt;Best month score&lt;/div&gt;&lt;div
+class=”v” id=”maxMonthScore”&gt;0&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”summary-box”&gt;&lt;div
+class=”k”&gt;Total study minutes&lt;/div&gt;&lt;div class=”v”
+id=”totalStudyMonth”&gt;0&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;div
+style=”height:14px”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;div class=”table-wrap”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;table
+style=”min-width:900px”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;thead&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>              &lt;tr&gt;&lt;th&gt;Month&lt;/th&gt;&lt;th&gt;Study
+Days&lt;/th&gt;&lt;th&gt;Planned Minutes&lt;/th&gt;&lt;th&gt;Actual
+Minutes&lt;/th&gt;&lt;th&gt;Tasks Done&lt;/th&gt;&lt;th&gt;Avg Time
+Efficiency&lt;/th&gt;&lt;th&gt;Avg Score&lt;/th&gt;&lt;th&gt;Completion&lt;/th&gt;&lt;/tr&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;/thead&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;tbody
+id=”monthlyTable”&gt;&lt;/tbody&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/table&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;/section&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;section class=”section”
+id=”setup”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      &lt;div class=”grid cols-2”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;div class=”card”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;h3&gt;Targets&lt;/h3&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”form-row two”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Planned
+Study / Day (min)&lt;/label&gt;&lt;input type=”number” id=”targetStudy”
+min=”0”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Planned
+Breaks / Day (min)&lt;/label&gt;&lt;input type=”number” id=”targetBreaks”
+min=”0”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”form-row two”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>           
+&lt;div&gt;&lt;label&gt;Suggested Daily Score Target&lt;/label&gt;&lt;input
+type=”number” id=”targetScore” min=”0” max=”100”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div&gt;&lt;label&gt;Streak
+Goal (days)&lt;/label&gt;&lt;input type=”number” id=”targetStreak”
+min=”0”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;h3
+style=”margin-top:8px”&gt;Study Schedule&lt;/h3&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”schedule-list”
+id=”scheduleList”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”btnrow”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;button class=”btn-primary”
+id=”addScheduleBtn”&gt;Add Schedule Row&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;button class=”btn-light”
+id=”saveSetupBtn”&gt;Save Setup&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;button class=”btn-danger”
+id=”resetBtn”&gt;Reset All Data&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;div class=”card”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;h3&gt;How to use&lt;/h3&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”helpbox”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;p class=”muted”
+style=”margin-top:0”&gt;1. Open &lt;b&gt;Daily Tracker&lt;/b&gt; and fill one
+row for each day.&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;p class=”muted”&gt;2. The
+app saves everything in your browser using &lt;b&gt;LocalStorage&lt;/b&gt;.&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;p class=”muted”&gt;3.
+Weekly and Monthly summaries update automatically.&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;p class=”muted”
+style=”margin-bottom:0”&gt;4. Use &lt;b&gt;Setup&lt;/b&gt; to change targets
+and your study schedule.&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div style=”height:14px”&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;div class=”card”
+style=”background:#fafcff”&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;h3
+style=”margin-top:0”&gt;Saved data notes&lt;/h3&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>            &lt;div class=”small”&gt;This
+page works offline after the first load. To move your data to another device,
+use browser export tools or copy the LocalStorage data from developer
+tools.&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    &lt;/section&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  &lt;/div&gt;&lt;script&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>(() =&gt; {</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Const STORAGE_KEY =
+‘history_revision_progress_tracker_v1’;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Const defaultData = {</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Entries: [],</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Setup: {</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Targets: { plannedStudy: 210,
+plannedBreaks: 15, scoreTarget: 80, streakGoal: 7 },</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Schedule: [</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        { start: ’10:00’, end: ’10:50’,
+label: ‘Study’ },</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        { start: ’10:50’, end: ’10:55’,
+label: ‘Break’ },</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        { start: ’10:55’, end: ’11:45’,
+label: ‘Study’ },</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        { start: ’11:45’, end: ’11:50’,
+label: ‘Break’ },</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        { start: ’11:50’, end: ’12:40’,
+label: ‘Study’ },</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        { start: ’12:40’, end: ’12:55’,
+label: ‘Break’ },</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        { start: ’12:55’, end: ‘1:45’,
+label: ‘Study’ },</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      ]</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  };</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Const els = {</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Date: document.getElementById(‘date’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Day: document.getElementById(‘day’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    weekNo: document.getElementById(‘weekNo’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    monthNo:
+document.getElementById(‘monthNo’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    plannedStudy:
+document.getElementById(‘plannedStudy’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    actualStudy:
+document.getElementById(‘actualStudy’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    breakMinutes:
+document.getElementById(‘breakMinutes’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    tasksPlanned:
+document.getElementById(‘tasksPlanned’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    tasksDone:
+document.getElementById(‘tasksDone’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    topics:
+document.getElementById(‘topics’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    notes:
+document.getElementById(‘notes’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    timeEfficiency:
+document.getElementById(‘timeEfficiency’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    dailyScore:
+document.getElementById(‘dailyScore’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    saveBtn:
+document.getElementById(‘saveBtn’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    newBtn:
+document.getElementById(‘newBtn’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    fillTodayBtn:
+document.getElementById(‘fillTodayBtn’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    deleteBtn: document.getElementById(‘deleteBtn’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    dailyTable:
+document.getElementById(‘dailyTable’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    weeklyTable:
+document.getElementById(‘weeklyTable’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    monthlyTable:
+document.getElementById(‘monthlyTable’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    todayScore:
+document.getElementById(‘todayScore’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    todayScoreHint:
+document.getElementById(‘todayScoreHint’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    weekScore:
+document.getElementById(‘weekScore’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    monthScore:
+document.getElementById(‘monthScore’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    streak:
+document.getElementById(‘streak’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    bestWeek:
+document.getElementById(‘bestWeek’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    avgWeekScore:
+document.getElementById(‘avgWeekScore’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    maxWeekScore:
+document.getElementById(‘maxWeekScore’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    totalStudyWeek:
+document.getElementById(‘totalStudyWeek’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    bestMonth:
+document.getElementById(‘bestMonth’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    avgMonthScore:
+document.getElementById(‘avgMonthScore’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    maxMonthScore:
+document.getElementById(‘maxMonthScore’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    totalStudyMonth:
+document.getElementById(‘totalStudyMonth’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    targetStudy:
+document.getElementById(‘targetStudy’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    targetBreaks: document.getElementById(‘targetBreaks’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    targetScore:
+document.getElementById(‘targetScore’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    targetStreak:
+document.getElementById(‘targetStreak’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    scheduleList:
+document.getElementById(‘scheduleList’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    addScheduleBtn: document.getElementById(‘addScheduleBtn’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    saveSetupBtn:
+document.getElementById(‘saveSetupBtn’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    resetBtn:
+document.getElementById(‘resetBtn’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    scoreBar:
+document.getElementById(‘scoreBar’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    scorePill:
+document.getElementById(‘scorePill’),</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  };</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Let state = loadState();</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Let selectedDate = null;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Function loadState(){</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Try{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Const raw =
+localStorage.getItem(STORAGE_KEY);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      If(!raw) return
+structuredClone(defaultData);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Const parsed = JSON.parse(raw);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Return {</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        Entries: Array.isArray(parsed.entries)
+? parsed.entries : [],</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        Setup: {</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          Targets: {
+…defaultData.setup.targets, …(parsed.setup?.targets || {}) },</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>          Schedule:
+Array.isArray(parsed.setup?.schedule) &amp;&amp; parsed.setup.schedule.length ?
+parsed.setup.schedule : structuredClone(defaultData.setup.schedule)</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      };</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }catch€{</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>      Return structuredClone(defaultData);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Function saveState(){</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    localStorage.setItem(STORAGE_KEY,
+JSON.stringify(state));</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Function clamp(n, min=0, max=100){ return
+Math.min(max, Math.max(min, Number.isFinite(n) ? n : 0)); }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Function toNum(v){ const n = Number(v);
+return Number.isFinite(n) ? n : 0; }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Function pad2(n){ return
+String(n).padStart(2,’0’); }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Function dateStr(d){ return
+d.toISOString().slice(0,10); }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Function todayISO(){ const d = new
+Date(); const tzOffset = d.getTimezoneOffset() * 60000; return new
+Date(Date.now() – tzOffset).toISOString().slice(0,10); }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Function dayName(iso){</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    If(!iso) return ‘’;</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Const d = new Date(iso + ‘T00:00:00’);</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    Return d.toLocaleDateString(undefined,{
+weekday:’long’ });</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  }</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>  Function weekNumber(iso){</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>    If(!iso)</span></p>
+
+<p class=MsoNormal><span lang=EN-IN>&nbsp;</span></p>
+
+</div>
+
+</body>
+
+</html>
